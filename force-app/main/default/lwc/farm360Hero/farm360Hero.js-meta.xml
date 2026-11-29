@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Farm360 Hero</masterLabel>
+    <description>Home hero: headline, sub-line, Ask Farm360 and Browse buttons, example case, and how Farm360 works.</description>
+    <targets>
+        <target>lightningCommunity__Page</target>
+        <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="headline" type="String" label="Headline" default="Describe your crop problem. Get a plan, not just an answer." />
+            <property name="subline" type="String" label="Sub-line" default="Free for farmers. An expert steps in when needed." />
+            <property name="browseUrl" type="String" label="Browse solved problems URL" default="solved-problems" />
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

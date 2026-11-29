@@ -1,0 +1,30 @@
+/**
+ * @author Kuldeep Singh
+ * @created 20 November 2026
+ * @lastModified 29 November 2026
+ */
+.farm360 {
+  --farm360-brand: #2e7d32;
+  --farm360-brand-dark: #1b5e20;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.farm360-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.farm360-trust {
+  border-left: 4px solid var(--farm360-brand);
+}
+
+.farm360-trust__heading {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--farm360-brand-dark);
+}
+
+.farm360-trust__text {
+  font-size: 1rem;
+}

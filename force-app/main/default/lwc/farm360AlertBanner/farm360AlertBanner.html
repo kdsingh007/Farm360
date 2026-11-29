@@ -1,0 +1,35 @@
+<template>
+    <!--
+        @author Kuldeep Singh
+        @created 20 November 2026
+        @lastModified 29 November 2026
+    -->
+    <template lwc:if={show}>
+        <section class="bar" aria-label="District outbreak alerts">
+            <div class="inner">
+                <div class="alerts">
+                    <template for:each={alerts} for:item="alert">
+                        <div key={alert.key} class="alert slds-notify slds-notify_alert slds-alert_warning" role="status" aria-live="polite">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                <path d="M12 3 2 20h20L12 3zm0 6v5m0 3v.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                            <p class="text">
+                                <strong class="lead-desktop">District alert:</strong>
+                                <strong class="lead-phone">{alert.district} alert:</strong>
+                                {alert.message}
+                            </p>
+                        </div>
+                    </template>
+                </div>
+                <div class="picker">
+                    <label class="picker-label" for="district">District</label>
+                    <select id="district" class="slds-select select" aria-label="Choose your district for outbreak alerts" onchange={handleDistrict}>
+                        <template for:each={options} for:item="opt">
+                            <option key={opt.value} value={opt.value} selected={opt.selected}>{opt.label}</option>
+                        </template>
+                    </select>
+                </div>
+            </div>
+        </section>
+    </template>
+</template>

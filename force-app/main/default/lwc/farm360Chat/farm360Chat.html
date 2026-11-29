@@ -1,0 +1,65 @@
+<template>
+    <!--
+        @author Kuldeep Singh
+        @created 20 November 2026
+        @lastModified 29 November 2026
+    -->
+    <template lwc:if={isOpen}>
+        <section class="panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" onkeydown={handleKeydown}>
+            <header class="head">
+                <button type="button" class="icon-btn" aria-label="Close chat" onclick={close}>
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                </button>
+                <div class="head-text">
+                    <h2 class="title" id="chat-title">Farm360 Advisor</h2>
+                    <p class="subtitle">AI agent · experts review serious cases</p>
+                </div>
+            </header>
+
+            <div class="messages" role="log" aria-live="polite" aria-label="Conversation">
+                <template for:each={viewMessages} for:item="m">
+                    <div key={m.id} class={m.rowClass}>
+                        <div class={m.bubbleClass}>
+                            <template lwc:if={m.isSuccess}>
+                                <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="m8 12 3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                            </template>
+                            <template lwc:if={m.isWarn}>
+                                <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M3.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5M17 9l2 2 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                            </template>
+                            <p class="text">{m.text}</p>
+                        </div>
+                    </div>
+                </template>
+                <template lwc:if={sending}>
+                    <div class="row row-agent">
+                        <div class="bubble bubble-agent typing" aria-label="Farm360 is typing">
+                            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                </template>
+            </div>
+
+            <footer class="foot">
+                <div class="compose">
+                    <textarea
+                        class="input"
+                        rows="1"
+                        maxlength="1000"
+                        placeholder="Type your message"
+                        aria-label="Type your message"
+                        oninput={handleInput}
+                        onkeydown={handleInputKey}
+                    ></textarea>
+                    <button type="button" class="send" aria-label="Send message" disabled={sendDisabled} onclick={send}>
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12 20 4l-6 16-3-7-7-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"></path></svg>
+                    </button>
+                </div>
+                <p class="disclaimer">Farm360 can make mistakes. Serious cases go to an agronomist.</p>
+            </footer>
+        </section>
+    </template>
+
+    <button type="button" class="fab" aria-label="Chat with Farm360 Advisor" aria-expanded={expanded} onclick={open}>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H10l-4 3v-3H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg>
+    </button>
+</template>

@@ -1,0 +1,22 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "advice" : {
+      "title" : "Advice",
+      "description" : "Spraying advice to give the farmer based on the rain outlook.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true
+    },
+    "maxRainChance" : {
+      "title" : "Max Rain Chance",
+      "description" : "Highest hourly chance of rain (0-100 percent) over the next 48 hours. Empty when the forecast is unavailable.",
+      "lightning:type" : "lightning__integerType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

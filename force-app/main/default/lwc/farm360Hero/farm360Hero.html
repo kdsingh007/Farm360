@@ -1,0 +1,69 @@
+<template>
+    <!--
+        @author Kuldeep Singh
+        @created 20 November 2026
+        @lastModified 29 November 2026
+    -->
+    <section class="hero" aria-label="Farm360 introduction">
+        <div class="wrap hero-grid">
+            <div class="hero-text">
+                <p class="eyebrow">Free crop advice<span class="eyebrow-long"> for farmers</span></p>
+                <h1 class="headline">{headline}</h1>
+                <p class="subline">{subline}</p>
+                <div class="actions">
+                    <button type="button" class="slds-button btn btn-primary" aria-label="Ask Farm360 about your crop problem" onclick={handleAsk}>
+                        Ask Farm360
+                    </button>
+                    <a class="slds-button btn btn-secondary" href={browseUrl} aria-label="Browse problems other farmers have solved">
+                        Browse solved problems
+                    </a>
+                </div>
+                <template lwc:if={showChatHint}>
+                    <p class="hint" role="status">Tap the chat button at the bottom right to start.</p>
+                </template>
+            </div>
+
+            <aside class="example card" aria-label="Example case">
+                <div class="example-top">
+                    <span class="muted small">Example case</span>
+                    <span class="pill">Advised</span>
+                </div>
+                <p class="example-title">Tomato · Early Blight · Nashik</p>
+                <div class="facts">
+                    <div class="fact">
+                        <span class="muted small">Case</span>
+                        <strong>00001027</strong>
+                    </div>
+                    <div class="fact">
+                        <span class="muted small">Severity</span>
+                        <strong>Medium</strong>
+                    </div>
+                </div>
+                <p class="weather">
+                    <svg class="weather-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M7 15a4 4 0 0 1 .5-8 5 5 0 0 1 9.6 1.5A3.5 3.5 0 0 1 17 15H7zm1 2v3m4-3v3m4-3v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+                    </svg>
+                    Rain likely in the next 48 hours. Delay spraying.
+                </p>
+                <p class="muted small">We'll check back in 3 days: did the treatment work?</p>
+            </aside>
+        </div>
+    </section>
+
+    <section class="how" aria-labelledby="how-title">
+        <div class="wrap how-card">
+            <h2 class="how-title" id="how-title">How <span class="how-long">Farm360</span><span class="how-short">it</span> works</h2>
+            <ol class="steps">
+                <template for:each={steps} for:item="step">
+                    <li key={step.id} class="step">
+                        <span class="num" aria-hidden="true">{step.id}</span>
+                        <div>
+                            <p class="step-title">{step.title}</p>
+                            <p class="step-text">{step.text}</p>
+                        </div>
+                    </li>
+                </template>
+            </ol>
+        </div>
+    </section>
+</template>

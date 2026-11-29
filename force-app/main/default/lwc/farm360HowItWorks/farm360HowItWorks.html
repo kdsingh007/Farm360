@@ -1,0 +1,36 @@
+<template lwc:render-mode="light">
+    <!--
+        @author Kuldeep Singh
+        @created 20 November 2026
+        @lastModified 29 November 2026
+    -->
+  <section
+    class="farm360 slds-p-horizontal_medium slds-p-vertical_large"
+    aria-labelledby="farm360-how-heading"
+  >
+    <div class="farm360-container">
+      <h2
+        id="farm360-how-heading"
+        class="farm360-how__heading slds-m-bottom_medium"
+      >
+        {labels.heading}
+      </h2>
+      <ol class="slds-grid slds-wrap slds-gutters_x-small farm360-how__list">
+        <template for:each={steps} for:item="step">
+          <li
+            key={step.key}
+            class="slds-col slds-size_1-of-1 slds-medium-size_1-of-4 slds-m-bottom_small farm360-how__step"
+            aria-label={step.ariaLabel}
+          >
+            <div class="slds-box slds-theme_default farm360-how__card">
+              <span class="farm360-how__number" aria-hidden="true"
+                >{step.number}</span
+              >
+              <p class="farm360-how__text">{step.text}</p>
+            </div>
+          </li>
+        </template>
+      </ol>
+    </div>
+  </section>
+</template>

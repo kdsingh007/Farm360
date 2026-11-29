@@ -1,0 +1,14 @@
+{
+  "required" : [ "district" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "district" : {
+      "title" : "District",
+      "description" : "The farmer district: Nashik, Pune, Ahmednagar or Satara.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

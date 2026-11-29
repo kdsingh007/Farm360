@@ -1,0 +1,77 @@
+{
+  "required" : [ "farmerName", "farmerPhone", "crop", "district", "symptoms", "suspectedIssue", "severity", "confidence" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "confidence" : {
+      "title" : "Confidence",
+      "description" : "How confident you are in the diagnosis. One of: High, Medium, Low.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "crop" : {
+      "title" : "Crop",
+      "description" : "Crop affected. One of: Tomato, Paddy, Onion.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "district" : {
+      "title" : "District",
+      "description" : "Farmer district. One of: Nashik, Pune, Ahmednagar, Satara.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "farmerName" : {
+      "title" : "Farmer Name",
+      "description" : "Farmer full name as they gave it.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "farmerPhone" : {
+      "title" : "Farmer Phone",
+      "description" : "Farmer mobile number, e.g. +91 90000 00001. Needed later to check the case.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "severity" : {
+      "title" : "Severity",
+      "description" : "How serious the problem is. One of: Low, Medium, High.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "suspectedIssue" : {
+      "title" : "Suspected Issue",
+      "description" : "Diagnosis from Knowledge, using the article title, e.g. Early Blight.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "symptoms" : {
+      "title" : "Symptoms",
+      "description" : "Symptoms the farmer described, in plain words, including answers to follow-up questions.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "treatmentAdvised" : {
+      "title" : "Treatment Advised",
+      "description" : "The treatment steps you gave the farmer.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "weatherNote" : {
+      "title" : "Weather Note",
+      "description" : "Weather advice from Get Weather Outlook, e.g. rain chance and spray timing.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

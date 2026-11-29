@@ -1,0 +1,28 @@
+{
+  "required" : [ "caseNumber", "farmerPhone", "reason" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "caseNumber" : {
+      "title" : "Case Number",
+      "description" : "Case number the farmer was given, e.g. 00001001.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "farmerPhone" : {
+      "title" : "Farmer Phone",
+      "description" : "Mobile number the case was created with. Must match the case.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "reason" : {
+      "title" : "Reason",
+      "description" : "Why the farmer wants an agronomist, in their words.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

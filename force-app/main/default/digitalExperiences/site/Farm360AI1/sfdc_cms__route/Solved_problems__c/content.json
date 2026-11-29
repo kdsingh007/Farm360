@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Solved problems",
+  "contentBody" : {
+    "activeViewId" : "Solved_problems",
+    "configurationTags" : [ ],
+    "pageAccess" : "Public",
+    "routeType" : "custom-solved-problems",
+    "urlPrefix" : "solved-problems"
+  },
+  "urlName" : "solved-problems"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>District__c</fullName>
+    <label>District</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Nashik</fullName>
+                <default>false</default>
+                <label>Nashik</label>
+            </value>
+            <value>
+                <fullName>Pune</fullName>
+                <default>false</default>
+                <label>Pune</label>
+            </value>
+            <value>
+                <fullName>Ahmednagar</fullName>
+                <default>false</default>
+                <label>Ahmednagar</label>
+            </value>
+            <value>
+                <fullName>Satara</fullName>
+                <default>false</default>
+                <label>Satara</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

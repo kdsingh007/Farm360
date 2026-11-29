@@ -1,0 +1,88 @@
+/**
+ * @author Kuldeep Singh
+ * @created 20 November 2026
+ * @lastModified 29 November 2026
+ */
+:host {
+    --f360-green: #1f6b3b;
+    --f360-ink: #1d211e;
+    --f360-muted: #5d635f;
+    --f360-line: #e3e4df;
+    --f360-bg: #f5f5f1;
+    display: block;
+    font-size: 16px;
+    color: var(--f360-ink);
+}
+p {
+    margin: 0;
+}
+.wrap {
+    max-width: 960px;
+    margin: 0 auto;
+}
+.promise {
+    background: var(--f360-bg);
+    border-top: 1px solid var(--f360-line);
+    border-bottom: 1px solid var(--f360-line);
+    padding: 1.5rem 1rem;
+}
+.promise-row {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 0.75rem 1rem;
+    align-items: start;
+}
+.shield {
+    width: 32px;
+    height: 32px;
+    color: var(--f360-green);
+}
+.promise-text {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.promise-link {
+    grid-column: 2;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--f360-green);
+    font-weight: 600;
+    text-decoration: underline;
+}
+.foot {
+    background: var(--f360-bg);
+    padding: 1.25rem 1rem 5rem; /* room for the floating chat button */
+}
+.foot-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    color: var(--f360-muted);
+    font-size: 0.8125rem;
+    line-height: 1.45;
+}
+
+@media (min-width: 768px) {
+    .promise {
+        padding: 2rem 1.5rem;
+    }
+    .promise-row {
+        grid-template-columns: 40px 1fr auto;
+        align-items: center;
+        gap: 1.5rem;
+    }
+    .promise-text {
+        font-size: 1.0625rem;
+    }
+    .promise-link {
+        grid-column: auto;
+    }
+    .foot {
+        padding: 1.5rem 1.5rem 2rem;
+    }
+    .foot-row {
+        grid-template-columns: 1fr 2fr;
+        gap: 2rem;
+    }
+}

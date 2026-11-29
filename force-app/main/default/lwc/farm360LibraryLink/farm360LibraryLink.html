@@ -1,0 +1,28 @@
+<template lwc:render-mode="light">
+    <!--
+        @author Kuldeep Singh
+        @created 20 November 2026
+        @lastModified 29 November 2026
+    -->
+  <section class="farm360 slds-p-horizontal_medium slds-p-vertical_small">
+    <div class="farm360-container">
+      <article class="slds-card farm360-card">
+        <div
+          class="slds-card__body slds-card__body_inner slds-p-vertical_medium"
+        >
+          <h2 class="farm360-card__title slds-m-bottom_x-small">
+            {labels.title}
+          </h2>
+          <p class="slds-m-bottom_medium">{labels.body}</p>
+          <a
+            href={href}
+            class="slds-button slds-button_outline-brand farm360-link"
+            aria-label={labels.linkAria}
+          >
+            {labels.linkText}
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+</template>

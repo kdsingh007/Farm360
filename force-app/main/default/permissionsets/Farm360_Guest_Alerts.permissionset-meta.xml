@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>Farm360AlertController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>Farm360ChatController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>Farm360LibraryController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Farm360 public site guest user: Farm360AlertController (approved alerts) and Farm360LibraryController (published Knowledge) only. No Case or Contact access.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Farm360 Guest Alerts</label>
+</PermissionSet>

@@ -1,0 +1,88 @@
+<template>
+    <!--
+        @author Kuldeep Singh
+        @created 20 November 2026
+        @lastModified 29 November 2026
+    -->
+    <section class="page" aria-labelledby="sp-title">
+        <div class="wrap">
+            <h1 class="title" id="sp-title">Solved problems</h1>
+            <p class="intro">Search problems other farmers have already solved. Not finding yours? Ask Farm360.</p>
+
+            <div class="search" role="search">
+                <input
+                    class="slds-input search-input"
+                    type="search"
+                    placeholder="Describe what you see, e.g. yellow spots with rings"
+                    aria-label="Search solved problems"
+                    value={draft}
+                    oninput={handleInput}
+                    onkeyup={handleKey}
+                />
+                <button type="button" class="slds-button btn btn-primary" onclick={runSearch}>Search</button>
+            </div>
+
+            <div class="chips" role="group" aria-label="Filter by type">
+                <template for:each={chips} for:item="c">
+                    <button key={c.label} type="button" class={c.cls} aria-pressed={c.pressed} data-chip={c.label} onclick={handleChip}>{c.label}</button>
+                </template>
+            </div>
+
+            <div class="layout">
+                <div class="list">
+                    <p class="count" role="status" aria-live="polite">{countLabel}</p>
+                    <template for:each={cards} for:item="r">
+                        <button key={r.id} type="button" class={r.cls} aria-current={r.current} data-id={r.id} onclick={handleSelect}>
+                            <span class="eyebrow">{r.eyebrow}</span>
+                            <span class="result-title">{r.title}</span>
+                            <span class="result-summary">{r.summary}</span>
+                        </button>
+                    </template>
+                    <template lwc:if={showEmpty}>
+                        <p class="empty">Nothing found. Try other words, or ask Farm360 about your crop.</p>
+                    </template>
+                </div>
+
+                <template lwc:if={selected}>
+                    <article class="detail" aria-labelledby="sp-detail-title">
+                        <p class="eyebrow eyebrow-green">{selected.eyebrow}</p>
+                        <h2 class="detail-title" id="sp-detail-title">{selected.title}</h2>
+
+                        <h3 class="sub">What you see</h3>
+                        <lightning-formatted-rich-text class="rich" value={selected.symptoms}></lightning-formatted-rich-text>
+
+                        <h3 class="sub">What to do</h3>
+                        <lightning-formatted-rich-text class="rich" value={selected.treatment}></lightning-formatted-rich-text>
+
+                        <template lwc:if={selected.weatherCaution}>
+                            <p class="note note-sky">
+                                <svg class="note-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <path d="M7 15a4 4 0 0 1 .5-8 5 5 0 0 1 9.6 1.5A3.5 3.5 0 0 1 17 15H7zm1 2v3m4-3v3m4-3v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+                                </svg>
+                                <span><strong>Weather caution:</strong> {selected.weatherCaution}</span>
+                            </p>
+                        </template>
+                        <template lwc:if={selected.escalateIf}>
+                            <p class="note note-warn">
+                                <svg class="note-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                                    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+                                    <path d="M12 7v6m0 3v.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                                </svg>
+                                <span><strong>Get an expert if:</strong> {selected.escalateIf}</span>
+                            </p>
+                        </template>
+
+                        <div class="ask-row">
+                            <p>Not sure this is your problem?</p>
+                            <button type="button" class="slds-button btn btn-primary" aria-label="Ask Farm360 about my crop" onclick={handleAsk}>Ask Farm360 about my crop</button>
+                        </div>
+                        <template lwc:if={showChatHint}>
+                            <p class="hint" role="status">Tap the chat button at the bottom right to start.</p>
+                        </template>
+                        <p class="small muted">Follow the product label and your local agriculture officer.</p>
+                    </article>
+                </template>
+            </div>
+        </div>
+    </section>
+</template>

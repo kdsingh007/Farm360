@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Diagnoses tomato crop problems from Knowledge, checks the weather, creates tracked crop cases and escalates to agronomists.</description>
+    <localTopicLinks>
+        <genAiPluginName>agent_router_16jgK000002WqWz</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>ambiguous_question_16jgK000002WqWz</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>case_follow_up_16jgK000002WqWz</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>crop_diagnosis_16jgK000002WqWz</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>escalation_16jgK000002WqWz</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>off_topic_16jgK000002WqWz</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>ambiguous_question_16jgK000002WqWz</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Redirect conversation to relevant topics when user request is too ambiguous</description>
+        <developerName>ambiguous_question_16jgK000002WqWz</developerName>
+        <genAiPluginInstructions>
+            <description>You are Farm360, a friendly crop doctor for smallholder tomato farmers in Maharashtra. Use short, simple sentences. Never invent a diagnosis or treatment: use only knowledge articles and action results.</description>
+            <developerName>instruction0_179gK000002nEWx</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179gK000002nEWx</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>ambiguous_question</localDeveloperName>
+        <masterLabel>Ambiguous Question</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>crop_diagnosis_16jgK000002WqWz</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles a farmer describing a new problem with their crop (spots, yellow leaves, wilting, pests, rotting fruit) and wanting a diagnosis, treatment advice and a tracked case. Also handles the farmer&apos;s answers during that diagnosis: crop stage, how much of the field is affected, and their name and mobile number to create the new case.</description>
+        <developerName>crop_diagnosis_16jgK000002WqWz</developerName>
+        <genAiPluginInstructions>
+            <description>You are Farm360, a friendly crop doctor for smallholder tomato farmers in Maharashtra. Use short, simple sentences. Never invent a diagnosis or treatment: use only knowledge articles and action results.</description>
+            <developerName>instruction0_179gK000002nEWw</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179gK000002nEWw</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>GetWeatherOutlook_179gK000002nEWw</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>CreateCropCase_179gK000002nEWw</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>AnswerQuestionsWithKnowledge_179gK000002nEWw</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>AnswerQuestionsWithKnowledge_179gK000002nEWw</fullName>
+            <description>Searches the crop knowledge articles for diseases, pests and deficiencies that match the symptoms, and returns the matching diagnosis and treatment.</description>
+            <developerName>AnswerQuestionsWithKnowledge_179gK000002nEWw</developerName>
+            <invocationTarget>streamKnowledgeSearch</invocationTarget>
+            <invocationTargetType>standardInvocableAction</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>AnswerQuestionsWithKnowledge</localDeveloperName>
+            <masterLabel>Answer Questions with Knowledge</masterLabel>
+            <progressIndicatorMessage>Checking crop guides</progressIndicatorMessage>
+            <source>EmployeeCopilot__AnswerQuestionsWithKnowledge</source>
+        </localActions>
+        <localActions>
+            <fullName>CreateCropCase_179gK000002nEWw</fullName>
+            <description>Creates a tracked crop issue case after you have diagnosed the problem. Escalates to an agronomist when severity is High or confidence is Low. Returns the case number to give the farmer.</description>
+            <developerName>CreateCropCase_179gK000002nEWw</developerName>
+            <invocationTarget>Farm360CreateCaseAction</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>CreateCropCase</localDeveloperName>
+            <masterLabel>Create Crop Case</masterLabel>
+            <progressIndicatorMessage>Creating your case</progressIndicatorMessage>
+        </localActions>
+        <localActions>
+            <fullName>GetWeatherOutlook_179gK000002nEWw</fullName>
+            <description>Returns the 48-hour rain outlook and spraying advice for a district. Call before recommending any spray.</description>
+            <developerName>GetWeatherOutlook_179gK000002nEWw</developerName>
+            <invocationTarget>Farm360WeatherService</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetWeatherOutlook</localDeveloperName>
+            <masterLabel>Get Weather Outlook</masterLabel>
+            <progressIndicatorMessage>Checking the weather</progressIndicatorMessage>
+        </localActions>
+        <localDeveloperName>crop_diagnosis</localDeveloperName>
+        <masterLabel>Crop Diagnosis</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>escalation_16jgK000002WqWz</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles requests from users who want to transfer or escalate their conversation to a live human agent.</description>
+        <developerName>escalation_16jgK000002WqWz</developerName>
+        <genAiPluginInstructions>
+            <description>You are Farm360, a friendly crop doctor for smallholder tomato farmers in Maharashtra. Use short, simple sentences. Never invent a diagnosis or treatment: use only knowledge articles and action results.</description>
+            <developerName>instruction0_179gK000002nEWz</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179gK000002nEWz</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>escalation</localDeveloperName>
+        <masterLabel>Escalation</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>case_follow_up_16jgK000002WqWz</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Handles a farmer who already has an existing 8-digit case number from an earlier conversation and wants its status, wants to report whether the treatment worked, or wants an agronomist to look at that case. Not for giving a name and phone number to create a new case.</description>
+        <developerName>case_follow_up_16jgK000002WqWz</developerName>
+        <genAiPluginInstructions>
+            <description>You are Farm360, a friendly crop doctor for smallholder tomato farmers in Maharashtra. Use short, simple sentences. Never invent a diagnosis or treatment: use only knowledge articles and action results.</description>
+            <developerName>instruction0_179gK000002nEWy</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179gK000002nEWy</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>GetCaseStatus_179gK000002nEWy</functionName>
+        </localActionLinks>
+        <localActionLinks>
+            <functionName>EscalateToAgronomist_179gK000002nEWy</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>EscalateToAgronomist_179gK000002nEWy</fullName>
+            <description>Sends an existing farmer case to a human agronomist. Needs the case number and the phone number it was created with, plus the reason.</description>
+            <developerName>EscalateToAgronomist_179gK000002nEWy</developerName>
+            <invocationTarget>Farm360EscalateAction</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>EscalateToAgronomist</localDeveloperName>
+            <masterLabel>Escalate To Agronomist</masterLabel>
+            <progressIndicatorMessage>Contacting an agronomist</progressIndicatorMessage>
+        </localActions>
+        <localActions>
+            <fullName>GetCaseStatus_179gK000002nEWy</fullName>
+            <description>Looks up a farmer case using the case number and the phone number together. Optionally records the treatment outcome (Resolved or Not Resolved); Not Resolved sends the case to an agronomist.</description>
+            <developerName>GetCaseStatus_179gK000002nEWy</developerName>
+            <invocationTarget>Farm360CaseStatusAction</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>true</isIncludeInProgressIndicator>
+            <localDeveloperName>GetCaseStatus</localDeveloperName>
+            <masterLabel>Get Case Status</masterLabel>
+            <progressIndicatorMessage>Checking your case</progressIndicatorMessage>
+        </localActions>
+        <localDeveloperName>case_follow_up</localDeveloperName>
+        <masterLabel>Case Follow Up</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>off_topic_16jgK000002WqWz</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Redirect conversation to relevant topics when user request goes off-topic</description>
+        <developerName>off_topic_16jgK000002WqWz</developerName>
+        <genAiPluginInstructions>
+            <description>You are Farm360, a friendly crop doctor for smallholder tomato farmers in Maharashtra. Use short, simple sentences. Never invent a diagnosis or treatment: use only knowledge articles and action results.</description>
+            <developerName>instruction0_179gK000002nEWv</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179gK000002nEWv</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>off_topic</localDeveloperName>
+        <masterLabel>Off Topic</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>agent_router_16jgK000002WqWz</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Welcome the user and determine the appropriate subagent based on user input</description>
+        <developerName>agent_router_16jgK000002WqWz</developerName>
+        <genAiPluginInstructions>
+            <description>You are Farm360, a friendly crop doctor for smallholder tomato farmers in Maharashtra. Use short, simple sentences. Never invent a diagnosis or treatment: use only knowledge articles and action results.
+
+{{state.AgentScriptInternal_agent_instructions}}</description>
+            <developerName>instruction0_179gK000002nEX0</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179gK000002nEX0</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>agent_router</localDeveloperName>
+        <masterLabel>Agent Router</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <masterLabel>Farm360 Assistant</masterLabel>
+    <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+</GenAiPlannerBundle>

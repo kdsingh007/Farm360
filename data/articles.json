@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Early Blight",
+    "urlName": "early-blight",
+    "symptoms": [
+      "brown spots with rings on lower leaves",
+      "yellow area around the spots",
+      "lower leaves drying and falling off",
+      "dark sunken patch on fruit near the stalk"
+    ],
+    "treatment": "1. Pick off and destroy spotted lower leaves; do not leave them in the field.\n2. Water at the base of the plant in the morning, not over the leaves, and keep space between plants for air flow.\n3. Spray a copper-based or other protective fungicide recommended for tomato, covering both sides of the leaves.\n4. Next season, do not plant tomato, potato, chilli or brinjal in the same field.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not spray if rain is expected within a few hours or when the wind is strong.",
+    "escalateIf": "Spots spread to upper leaves or fruit even after spraying."
+  },
+  {
+    "title": "Late Blight",
+    "urlName": "late-blight",
+    "symptoms": [
+      "large dark wet-looking patches on leaves",
+      "white fuzzy growth under leaves in the morning",
+      "black patches on stems",
+      "hard brown greasy patches on fruit",
+      "plants dying quickly in cool wet weather"
+    ],
+    "treatment": "1. Uproot and destroy badly affected plants at once; do not compost them.\n2. Stake plants, remove extra lower leaves and avoid wetting the leaves when watering.\n3. Spray a fungicide recommended for late blight on tomato; protect healthy plants nearby as well.\n4. After harvest, remove all crop waste and do not plant tomato or potato in that field next season.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not spray just before rain, as it washes the fungicide off; cool, cloudy, wet days are when the disease spreads fastest.",
+    "escalateIf": "The disease reaches new plants within 2-3 days."
+  },
+  {
+    "title": "Leaf Curl Virus",
+    "urlName": "leaf-curl-virus",
+    "symptoms": [
+      "leaves curling upward and cupping",
+      "small crinkled yellow leaves",
+      "plant stunted and bushy",
+      "very few flowers or fruits"
+    ],
+    "treatment": "1. There is no cure for an infected plant; uproot and destroy curled plants early so they do not spread the virus.\n2. Control whitefly, which carries the virus: put up yellow sticky traps and spray a neem-based product or an insecticide recommended for whitefly.\n3. Keep the field and borders free of weeds.\n4. Next season, use a virus-tolerant variety and raise seedlings under insect-proof net.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not spray in strong wind or in the hot midday sun.",
+    "escalateIf": "More than 10% of plants show leaf curl."
+  },
+  {
+    "title": "Bacterial Wilt",
+    "urlName": "bacterial-wilt",
+    "symptoms": [
+      "plant wilting suddenly while leaves stay green",
+      "plant droops in the afternoon and recovers at night",
+      "brown colour inside the stem when cut",
+      "milky liquid comes out of cut stem in water"
+    ],
+    "treatment": "1. Uproot wilted plants with the soil around the roots and destroy them away from the field.\n2. No spray cures this disease; clean tools and do not let water from the affected patch flow to healthy plants.\n3. Improve drainage and avoid waterlogging.\n4. Grow non-host crops such as cereals in this field for the next seasons, and avoid tomato, brinjal, chilli and potato there.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not flood-irrigate after heavy rain, because standing water spreads the bacteria.",
+    "escalateIf": "Wilting spreads to neighbouring plants within a week."
+  },
+  {
+    "title": "Fruit Borer",
+    "urlName": "fruit-borer",
+    "symptoms": [
+      "round holes in tomato fruits",
+      "green caterpillar inside the fruit",
+      "fruits rotting with droppings near the hole",
+      "holes in flower buds"
+    ],
+    "treatment": "1. Pick and destroy bored fruits and any caterpillars you see.\n2. Put up pheromone traps to check moth numbers, and bird perches in the field.\n3. When young caterpillars are seen, spray a biological product such as a Bt-based or NPV-based spray.\n4. If damage keeps increasing, use an insecticide recommended for tomato fruit borer.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Spray in the early morning or evening, not in strong wind or when rain is expected.",
+    "escalateIf": "More than 10% of fruits have borer holes."
+  },
+  {
+    "title": "Whitefly",
+    "urlName": "whitefly",
+    "symptoms": [
+      "tiny white insects fly up when leaves are shaken",
+      "small white insects under the leaves",
+      "sticky leaves with black coating",
+      "leaves turning yellow"
+    ],
+    "treatment": "1. Put up yellow sticky traps across the field.\n2. Remove weeds and heavily infested lower leaves.\n3. Spray a neem-based product or insecticidal soap, covering the underside of the leaves.\n4. If numbers stay high, use an insecticide recommended for whitefly, and do not use the same type again and again.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not spray in the hot midday sun or in strong wind; spray in the early morning or evening.",
+    "escalateIf": "Leaf curling appears on plants along with whitefly, which can mean a virus."
+  },
+  {
+    "title": "Blossom End Rot",
+    "urlName": "blossom-end-rot",
+    "symptoms": [
+      "dark sunken patch at the bottom of fruit",
+      "black leathery bottom on tomatoes",
+      "wet-looking spot at the bottom of green fruit"
+    ],
+    "treatment": "1. This is not a disease; it comes from too little calcium reaching the fruit, mostly due to uneven watering. Water regularly and evenly, without letting the soil dry out and then flooding it.\n2. Spread mulch around plants to keep soil moisture even.\n3. Do not give too much nitrogen fertiliser; get a soil test and add a calcium source only if the test shows it is needed.\n4. Remove affected fruits; they will not recover.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not apply fertiliser just before heavy rain, as it gets washed away.",
+    "escalateIf": "New fruits keep rotting 2 weeks after watering has been made regular."
+  },
+  {
+    "title": "Nitrogen Deficiency",
+    "urlName": "nitrogen-deficiency",
+    "symptoms": [
+      "older lower leaves turning pale yellow",
+      "whole plant light green",
+      "slow growth with thin stems",
+      "small leaves and few fruits"
+    ],
+    "treatment": "1. Get a soil test to confirm what the soil is short of.\n2. Add well-rotted farmyard manure or compost.\n3. Apply a nitrogen fertiliser in small split doses instead of all at once.\n4. Do not give too much nitrogen, as the plant then makes leaves instead of fruit.\nFollow the product label and your local agriculture officer.",
+    "weatherCaution": "Do not apply nitrogen fertiliser just before heavy rain or on waterlogged soil.",
+    "escalateIf": "Yellowing spreads to the new top leaves or does not improve 2 weeks after feeding."
+  }
+]

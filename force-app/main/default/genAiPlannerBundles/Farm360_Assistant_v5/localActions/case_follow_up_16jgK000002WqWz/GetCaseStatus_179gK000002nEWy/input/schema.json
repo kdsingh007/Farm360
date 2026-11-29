@@ -1,0 +1,28 @@
+{
+  "required" : [ "caseNumber", "farmerPhone" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "caseNumber" : {
+      "title" : "Case Number",
+      "description" : "Case number the farmer was given, e.g. 00001001.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "farmerPhone" : {
+      "title" : "Farmer Phone",
+      "description" : "Mobile number the case was created with. Must match the case.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    },
+    "outcome" : {
+      "title" : "Outcome",
+      "description" : "Optional. Only set when the farmer says how the treatment went: Resolved or Not Resolved.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

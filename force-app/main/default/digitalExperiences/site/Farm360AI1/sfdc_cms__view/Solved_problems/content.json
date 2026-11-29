@@ -1,0 +1,85 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Solved problems",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"b6a030e8-5945-4cc7-8ca7-5eef6aa9f947\",\"columns\":[{\"UUID\":\"391c144e-40f6-4b45-81b4-9cbd138568f5\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "definition" : "c:farm360Header",
+              "id" : "096d3479-478c-417f-ba41-ab21fcfd99a7",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "definition" : "c:farm360SolvedProblems",
+              "id" : "a3c9db28-ebb6-4f5c-9b63-04f2c4e0f621",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "definition" : "c:farm360Footer",
+              "id" : "cfe5a2e1-9dd7-4d02-afd1-a1152067ccf6",
+              "type" : "component"
+            } ],
+            "id" : "391c144e-40f6-4b45-81b4-9cbd138568f5",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "b6a030e8-5945-4cc7-8ca7-5eef6aa9f947",
+          "type" : "component"
+        } ],
+        "id" : "ae3a62e5-1b8b-45a9-ba1c-19c8a4c1aa2e",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Solved problems",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "59e863bb-a065-49be-8afd-250d57954952",
+          "type" : "component"
+        } ],
+        "id" : "f5fcdee0-922e-4dd6-873a-536202bc33d6",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "4b8411d5-78a9-4808-a127-a760c8ac09f7",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-solved-problems"
+  },
+  "urlName" : "solved-problems"
+}

@@ -1,0 +1,287 @@
+/**
+ * @author Kuldeep Singh
+ * @created 20 November 2026
+ * @lastModified 29 November 2026
+ */
+/* Farm360 look: phone first (360px), single column; desktop max 960px centred. */
+:host {
+    --f360-green: #1f6b3b;
+    --f360-green-soft: #e3f0e6;
+    --f360-ink: #1d211e;
+    --f360-muted: #5d635f;
+    --f360-line: #e3e4df;
+    --f360-bg: #f5f5f1;
+    --f360-sky: #eaf2fb;
+    --f360-sky-ink: #23425f;
+    display: block;
+    font-size: 16px;
+    color: var(--f360-ink);
+}
+p {
+    margin: 0;
+}
+.wrap {
+    max-width: 960px;
+    margin: 0 auto;
+}
+.hero {
+    background: var(--f360-bg);
+    padding: 1.5rem 1rem 1rem;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+.eyebrow {
+    color: var(--f360-green);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+.eyebrow-long,
+.how-long {
+    display: none;
+}
+.headline {
+    font-size: 2rem;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.75rem;
+}
+.subline {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    color: var(--f360-muted);
+    margin-bottom: 1.5rem;
+}
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0.5rem 1.25rem;
+    border-radius: 10px;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 0;
+}
+.btn-primary {
+    background: var(--f360-green);
+    border: 1px solid var(--f360-green);
+    color: #fff;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    background: #18562f;
+    color: #fff;
+}
+.btn-secondary {
+    background: #fff;
+    border: 1px solid #cfd1cb;
+    color: var(--f360-ink);
+}
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background: #f9f9f7;
+    color: var(--f360-ink);
+    text-decoration: none;
+}
+.hint {
+    margin-top: 0.75rem;
+    font-size: 1rem;
+}
+.card {
+    background: #fff;
+    border: 1px solid var(--f360-line);
+    border-radius: 14px;
+}
+/* Example case: desktop only, as in the mobile design. */
+.example {
+    display: none;
+    padding: 1.25rem;
+}
+.example-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.pill {
+    background: var(--f360-green-soft);
+    color: var(--f360-green);
+    border-radius: 999px;
+    padding: 0.125rem 0.625rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+.example-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0.25rem 0 0.75rem;
+}
+.facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.625rem;
+    margin-bottom: 0.875rem;
+}
+.fact {
+    display: flex;
+    flex-direction: column;
+    background: var(--f360-bg);
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
+}
+.weather {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+    background: var(--f360-sky);
+    color: var(--f360-sky-ink);
+    border-radius: 8px;
+    padding: 0.625rem 0.75rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9375rem;
+}
+.weather-icon {
+    width: 18px;
+    height: 18px;
+    flex: none;
+    margin-top: 2px;
+}
+.muted {
+    color: var(--f360-muted);
+}
+.small {
+    font-size: 0.8125rem;
+}
+.how {
+    background: var(--f360-bg);
+    padding: 0 1rem 1.5rem;
+}
+.how-card {
+    background: #fff;
+    border: 1px solid var(--f360-line);
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+}
+.how-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 0.75rem;
+}
+.steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+}
+.step {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 44px;
+}
+.num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--f360-green-soft);
+    color: var(--f360-green);
+    font-weight: 700;
+}
+.step-title {
+    font-size: 1.0625rem;
+}
+.step-text {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        padding: 3rem 1.5rem;
+    }
+    .hero-grid {
+        grid-template-columns: 1.15fr 1fr;
+        gap: 3rem;
+    }
+    .eyebrow-long,
+    .how-long {
+        display: inline;
+    }
+    .how-short {
+        display: none;
+    }
+    .headline {
+        font-size: 3rem;
+    }
+    .actions {
+        flex-direction: row;
+    }
+    .btn-primary {
+        min-width: 145px;
+    }
+    .btn-secondary {
+        min-width: 220px;
+    }
+    .example {
+        display: block;
+    }
+    .how {
+        background: #fff;
+        border-top: 1px solid var(--f360-line);
+        border-bottom: 1px solid var(--f360-line);
+        padding: 3.5rem 1.5rem;
+    }
+    .how-card {
+        background: transparent;
+        border: 0;
+        padding: 0;
+    }
+    .how-title {
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+    }
+    .steps {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0.875rem;
+    }
+    .step {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        border: 1px solid var(--f360-line);
+        border-radius: 12px;
+        padding: 1.125rem;
+    }
+    .num {
+        width: 32px;
+        height: 32px;
+    }
+    .step-title {
+        font-weight: 700;
+        margin-bottom: 0.375rem;
+    }
+    .step-text {
+        display: block;
+        color: var(--f360-muted);
+        font-size: 0.9375rem;
+        line-height: 1.45;
+    }
+}

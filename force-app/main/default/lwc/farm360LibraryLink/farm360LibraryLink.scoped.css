@@ -1,0 +1,43 @@
+/**
+ * @author Kuldeep Singh
+ * @created 20 November 2026
+ * @lastModified 29 November 2026
+ */
+.farm360 {
+  --farm360-brand: #2e7d32;
+  --farm360-brand-dark: #1b5e20;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.farm360-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.farm360-card {
+  border-left: 4px solid var(--farm360-brand);
+}
+
+.farm360-card__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.farm360-link {
+  min-height: 44px;
+  min-width: 44px;
+  width: 100%;
+  justify-content: center;
+  font-size: 1rem;
+  color: var(--farm360-brand-dark);
+  border-color: var(--farm360-brand);
+}
+
+@media (min-width: 48em) {
+  .farm360-link {
+    width: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}

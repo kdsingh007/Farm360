@@ -1,0 +1,109 @@
+/**
+ * @author Kuldeep Singh
+ * @created 20 November 2026
+ * @lastModified 29 November 2026
+ */
+/* Phone first: rounded yellow card; desktop: full-width yellow bar with the picker on the right. */
+:host {
+    --f360-warn-bg: #fdf2c8;
+    --f360-warn-line: #ecd48a;
+    --f360-warn-ink: #7a3a0e;
+    display: block;
+    font-size: 16px;
+}
+p {
+    margin: 0;
+}
+.bar {
+    padding: 1rem 1rem 0;
+}
+.inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.alerts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+/* Override SLDS warning colours to the Farm360 palette. */
+.alert.slds-notify_alert {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.75rem;
+    text-align: left;
+    min-height: 44px;
+    padding: 1rem 1.25rem;
+    background: var(--f360-warn-bg);
+    border: 1px solid var(--f360-warn-line);
+    border-radius: 12px;
+    color: var(--f360-warn-ink);
+}
+.icon {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    margin-top: 2px;
+}
+.text {
+    font-size: 1.0625rem;
+    line-height: 1.45;
+}
+.lead-desktop {
+    display: none;
+}
+.picker {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+.picker-label {
+    color: var(--f360-warn-ink);
+    font-size: 0.9375rem;
+}
+.select {
+    min-height: 44px;
+    min-width: 130px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border-color: #d9b75c;
+    background-color: #fff;
+}
+
+@media (min-width: 768px) {
+    .bar {
+        padding: 0;
+        background: var(--f360-warn-bg);
+        border-bottom: 1px solid var(--f360-warn-line);
+    }
+    .inner {
+        max-width: none;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0.5rem 1.25rem;
+    }
+    .alert.slds-notify_alert {
+        border: 0;
+        border-radius: 0;
+        padding: 0.25rem 0;
+        background: transparent;
+    }
+    .text {
+        font-size: 0.9375rem;
+    }
+    .lead-desktop {
+        display: inline;
+    }
+    .lead-phone {
+        display: none;
+    }
+    .picker {
+        flex: none;
+    }
+}
