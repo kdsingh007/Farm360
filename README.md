@@ -14,6 +14,7 @@ Satara (Maharashtra, India). A farmer describes the problem in plain words and c
 
 When 3 or more verified farmers report the same issue in one district within 7 days, Farm360 drafts an
 outbreak alert. Once an agronomist approves it, the alert appears as a banner on the public site.
+WEBSITE LINK: https://orgfarm-ed95857737-dev-ed.develop.my.site.com/agent/
 
 ## Architecture
 
